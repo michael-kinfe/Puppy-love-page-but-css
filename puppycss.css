@@ -1,0 +1,69 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.HEADER {
+    background: #29547f;
+    height: 60px;
+    text-align: center;
+    color: white;
+    padding-top: 10px;
+}
+.BANNER {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    display: block;
+}
+.PUPPIES-ROW {
+    width: 80%;
+    margin: 30px auto;
+    text-align: center;
+}
+.PUPPY {
+    width: 30%;
+    height: 320px;
+    object-fit: cover;
+    vertical-align: top;
+}
+.MISSING {
+    width: 30%;
+    height: 320px;
+    background: #E34960;
+    display: inline-block;
+    vertical-align: top;
+    font-size: 30px;
+    font-weight: bold;
+    padding-top: 60px;
+    display:inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding-top:0;
+
+}
+.TITLE {
+    text-align: center;
+    margin: 20px 0;
+}
+.MORE-PUPPIES-ROW {
+    width: 80%;
+    margin: 0px auto 30px auto;
+    display:flex;
+    gap:30px;
+    justify-content:center;
+    
+    text-align: center;
+}
+.PUPPY-LARGE {
+    width: 45%;
+    object-fit: cover;
+    vertical-align: top;
+}
+.FOOTER {
+    background: #29547f;
+    height: 200px;
+    text-align: center;
+    color: white;
+    padding-top: 70px;
+}
